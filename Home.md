@@ -1,5 +1,5 @@
-Welcome to the KeylesStorageSystem- wiki!
-
+## Welcome to the KeylesStorageSystem- wiki!
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/parcels_2.png)
 <string name="app_about_us">
         <p>This is an Academic Project;
             <font color='#aaff40b6'>Designed and Developed by Students</font> at the
