@@ -25,7 +25,7 @@ Campanion Mobile App can be found on this repository <a href="https://github.com
         </item>
         <item>
             <p>
-                <font color='#6ab344'>Clive F. Mgcina</font> : <b>Computer Systems Engineering Undergraduate</b>
+                <font color='#6ab344'><a href="https://www.facebook.com/fezile.clive.5">Clive F. Mgcina</a></font> : <b>Computer Systems Engineering Undergraduate</b>
             </p>
         </item>
         <item>
