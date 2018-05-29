@@ -14,7 +14,7 @@ Welcome to the KeylesStorageSystem- wiki!
 <item>
 <br/>
             <p>
-                <font color='#bc1142'>Sizwe I. Mkhonza</font> : <b>Computer Systems Engineering Undergraduate</b>
+                <font color='#bc1142'><a href="https://sites.google.com/s/0B5kdqf5nB-cuZ1MtcDdCRk40R0U/p/0B5kdqf5nB-cuZG9PUnhMSHJBRWc/preview?authuser=2">Sizwe I. Mkhonza</a></font> : <b>Computer Systems Engineering Undergraduate</b>
             </p>
         </item>
         <item>
