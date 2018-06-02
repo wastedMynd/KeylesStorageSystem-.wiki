@@ -48,3 +48,38 @@ Placing a parcel in the storage unit; the weight sensor cannot detect a parcel, 
 •	This event is mentioned at, the delimitation part of the document.
 
 •	System will dim that this storage unit is vacant.
+
+
+### Overview of the Retrieve Parcel Activity Diagram: 	
+
+
+
+1. At the system interface - The shopper must select the parcel retrieval option:
+
+1.1. The system will ask the shopper, whether he or she wants to continue to retrieve their parcel or not. 
+
+1.2. The system will ask the shopper to type the password.
+
+1.3. The system will check the password, if it is correct.
+
+1.3.1. If the password is correct, then the system will display the time the storage unit will be unlocked.
+
+1.3.2. If the password is incorrect the system will let the shopper a chance to retry again.
+
+1.3.2.1. If the shopper wishes to opt-out, the system will discard the changes done by the shopper, and the process ends.
+
+1.4. After the storage door delay has expired, the shopper is required to be at the selected storage unit, to retrieve the parcel.
+
+1.4.1. The door unlocks, the shopper will be prompted by the LED to open the storage unit door.
+
+1.4.2. The weight sensor will detect the absences of the placed parcel.
+
+1.4.2.1. If the shopper has removed the placed parcel, the weight sensor will indicate to the system to display a door closure LED flash.
+
+1.4.2.1.1. Then the SEI will be discarded from the database, and the storage unit will be available for the next user.
+
+1.4.2.1.2. The system will lock the storage unit door, the process end. 
+
+1.4.2.2. If the shopper did not remove the parcel, the weight sensor will indicate to the system that the parcel is still present.
+
+1.4.2.2.1. The system will flash both LEDS to indicate that the shopper must remove the placed parcel; this will go on indefinitely until the parcel is removed.    
