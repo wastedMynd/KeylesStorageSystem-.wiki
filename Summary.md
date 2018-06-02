@@ -1,0 +1,3 @@
+# Summary
+
+As we have seen the issue of supermarkets parcel storage insecurity has not been addressed properly by the various companies, therefore to solve this problem a keyless system utilizing raspberry pi, will automate the process of locking without a physical and would not open unless the parcel owner enters a password the user-friendly touch screen interface, this will be of great benefit to supermarkets as well fitness centres, and will create a much secure storage space in these areas.
