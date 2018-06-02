@@ -9,4 +9,3 @@ Modular-Key Parcel Locker this storage mechanism uses an actual key to secure st
 The Self-Serviced Parcel Lockers and The Postal Locker provide sufficient security to the parcel storage system, the gap is that they are not found in supermarket but are only found in postal offices and apartments courier, and they are mainly used various postal deliveries such as ordinary mails, registered mail, local parcels, and international ordinary parcels. Recipients can choose their nearest post office).
 
 Therefore, our project design implementation proposes to design a keyless parcel storage system to solve the security problem in a supermarket thereby helping to reduce the level of theft around the parcel kiosk with a self-serve automated storing system.
-
