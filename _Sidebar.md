@@ -5,7 +5,7 @@
 [Chapter 1](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Chapter-1)
 
 * [Research Aim](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Reseach-Aim)
-* [Objectives & Methodology]()
+* [Objectives & Methodology](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Objectives-&-Methodology)
 * [Importance of the research]()
 * [Delimitations]()
 * [Budget forecast]()
