@@ -17,7 +17,7 @@
 * [Design of Keyless Storage System](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Design-of-Keyless-Storage-System)
 * [Introduction](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Introduction)
 * [Literature Review](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Literature-Review)
-     * [Control Devices] (https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Control-Devices)
+     * [Control Devices](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Control-Devices)
 * [Simulation Model](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Simulation-Model)
 * [Comparison and Discussion of Results](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Comparison-and-Discussion-of-Results)
 * [Project Outcome](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Project-Outcome)
