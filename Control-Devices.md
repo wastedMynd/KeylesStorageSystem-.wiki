@@ -15,4 +15,4 @@ The following comprises of the control devices that the keyless storage system u
 •	ADC Multiplexer
 
 
-Some of the control devices can be referenced on (<a href="https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Objectives-&-Methodology">Objectives & Methodology</a>).
+Some of the control devices can be referenced on <a href="https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Objectives-&-Methodology">Objectives & Methodology</a>.
