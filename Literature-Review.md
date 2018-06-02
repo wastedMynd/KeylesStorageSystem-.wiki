@@ -7,3 +7,6 @@ The implemented Attendant Parcel Counter is an open view parcel storage system w
 Modular-Key Parcel Locker this storage mechanism uses an actual key to secure storage. The gap with this locking mechanism is that the key is handed to customers and in most cases is lost inside a retail, (And if this happens, another customer or any person can claim the parcels as theirs), also the fact that the key is copied in some instances, this increases the level of theft.
 
 The Self-Serviced Parcel Lockers and The Postal Locker provide sufficient security to the parcel storage system, the gap is that they are not found in supermarket but are only found in postal offices and apartments courier, and they are mainly used various postal deliveries such as ordinary mails, registered mail, local parcels, and international ordinary parcels. Recipients can choose their nearest post office).
+
+Therefore, our project design implementation proposes to design a keyless parcel storage system to solve the security problem in a supermarket thereby helping to reduce the level of theft around the parcel kiosk with a self-serve automated storing system.
+
