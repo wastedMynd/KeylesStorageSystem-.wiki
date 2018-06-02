@@ -4,4 +4,4 @@
 
 [Chapter 1](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Chapter-1)
 
-[Research Aim](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Reseach-Aim)
+* [Research Aim](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Reseach-Aim)
