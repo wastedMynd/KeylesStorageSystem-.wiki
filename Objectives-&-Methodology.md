@@ -4,9 +4,11 @@
 
 The figure above shows the component diagram of the Keyless Storage System, raspberry pi controls the whole process of storing and retrieving of parcels, while the microcontroller delegates the functions of locking and unlocking of the storage units (via the serial communication line between the raspberry pi and the microcontroller), and its response LED indicates (via the microcontroller to storage unit). The storage system interface handles the Input Output Interactions between the shopper and the Keyless Storage System (via the raspberry pi to the storage system interface).
 
-## Storage A Parcel (Process)
+## Storing A Parcel Processes
 
 ![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/storage%20process.jpg)
+
+_figure above shows steps taken by the shopper at the systems' terminal_
 
 ### Overview of the Store Parcel Activity Diagram: 
 
@@ -25,6 +27,8 @@ The figure above shows the component diagram of the Keyless Storage System, rasp
 1.3.1.1. If the shopper choose to display the SEI; this information will be display for a set duration and then disappear; (the shopper will be advised to remain at the terminal until this event has happened). 
 
 ![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/storage%20process_continued.jpg)
+
+_figure above shows steps taken by the shopper after locating their selected storage unit_
 
 1.4. The shopper is directed to go, to the storage unit section and wait for the selected storage unit to open. 
 
