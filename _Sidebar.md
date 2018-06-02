@@ -8,7 +8,7 @@
 * [Objectives & Methodology](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Objectives-&-Methodology)
 * [Importance of the Research](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Importance-of-the-Research)
 * [Delimitations](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Delimitations)
-* [Budget forecast]()
+* [Budget forecast](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Budget-forecast)
 * [Proposed Timetable]()
 * [Summary]()
 
