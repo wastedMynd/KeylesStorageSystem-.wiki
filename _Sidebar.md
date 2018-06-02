@@ -1,6 +1,6 @@
 **Keyless Storage System**
 
-[Home]()
+[Home](https://github.com/wastedMynd/KeylesStorageSystem-/wiki)
 
 [Chapter 1](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Chapter-1)
 
