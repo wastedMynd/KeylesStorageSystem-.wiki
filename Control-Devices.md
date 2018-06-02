@@ -1,0 +1,18 @@
+# Control Devices
+
+The following comprises of the control devices that the keyless storage system uses,
+
+•	Raspberry Pi 3
+
+•	8051 Microcontroller (AT89S8253)
+
+•	HD44780 4x20 LCD display
+
+•	Keypad 4x4 Matrix
+
+•	Load Cell (ALX-50KG)
+
+•	ADC Multiplexer
+
+
+Some of the control devices can be referenced on figure 3 of chapter 1; figure 3 shows Component: Diagram of the Keyless Storage System and how they connected.
