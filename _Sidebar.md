@@ -9,8 +9,8 @@
 * [Importance of the Research](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Importance-of-the-Research)
 * [Delimitations](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Delimitations)
 * [Budget forecast](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Budget-forecast)
-* [Proposed Timetable]()
-* [Summary]()
+* [Proposed Timetable](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Proposed-Timetable)
+* [Summary](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Summary)
 
 [Chapter 2]()
 
