@@ -10,13 +10,19 @@ The microcontroller circuit on the figure above; shows how it is able to relay t
 
 --------------------------------------------------------------------------------------------------------------------
 
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/practical mode implemented.jpg)
 
-The implementation of the Practical model was design on bread boards, so to easily implement the design functionality, the major control devices as seen on the figure above. 
-
+_The implementation of the Practical model was design on bread boards, so to easily implement the design functionality, the major control devices as seen on the figure above_ 
 
 --------------------------------------------------------------------------------------------------------------------
 
-Both figure 18 and 19, show the desired design outcome of the schematic and the user interface that will be used to trigger the control behaviour events. 
+![]()
+_ _
+
+
+![]()
+
+_Both figures show the desired design outcome of the schematic and the user interface that will be used to trigger the control behaviour events_
 
 Firstly the screen display “Keyless parcel counter kiosk”, which is the identifier of this system. Also the interface displays options: Home, Store a Parcel, Retrieve A Parcel, Help, About Us, this are the options that the user will choose from when using system interface. And the software part which is discussed earlier will handle the behaviour of each and every option that the user selects. The events on the screen are operating on the raspberry pi that is connected using HDMI to the laptop screen.
 
@@ -24,7 +30,3 @@ The connection of keypad, Microcontroller, relay, ADC, buttons and Dalen Pair In
 
 The power supply was placed to supply the voltage of 11.55V (12V) to the locks and the raspberry pi supplied the microcontroller with 5V. Also a raspberry pi is powered using a phone charger so it won't cause any damages.
 Finally if the user selects Store a Parcel, password is generated and the magnet lock is trigger to open a storage if empty. And if Retrieve a Parcel is selected and the entered password is correct using keypad, then the lock unlocks.
-
---------------------------------------------------------------------------------------------------------------------
-
-
