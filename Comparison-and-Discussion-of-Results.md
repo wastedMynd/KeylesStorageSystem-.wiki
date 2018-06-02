@@ -8,7 +8,7 @@ _Practical and Simulation outcome_
 
 This result reflects the desired outcome because if both baud rates and not the same then serial communication will not work. The raspberry pi will only work with baud rate greater then or equal to 9600bps.
 
------------------------------------------------------------------------------------------------------------------------
+
 ## Analysis of results
 
 ![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/analysis_of_results.png)
