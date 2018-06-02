@@ -19,6 +19,7 @@
 * [Literature Review](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Literature-Review)
      * [Control Devices](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Control-Devices)
 * [Simulation Model](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Simulation-Model)
+     * [Practical Model](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Practical-Model)
 * [Comparison and Discussion of Results](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Comparison-and-Discussion-of-Results)
 * [Project Outcome](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Project-Outcome)
 * [Recommendation](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Recommendation)
