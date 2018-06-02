@@ -1,5 +1,7 @@
 ## Research Aim
 
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/project%20aim.jpg)
+
 The aim of this project is to research and design a keyless storage system utilizing raspberry pi to solve the security problem of parcel counter; in a supermarket, in order to eliminate the incident of theft and parcel mishandling.
 This project will make use of Raspberry pi, 8051 microcontroller, storage unit boxes, display screen, input keypad, weight sensor, magnetic lock, display LEDs. The raspberry pi will handle the SEI database and the generation of storage unit password(s); it is also responsible for interfacing the function of locking and unlocking the storage unit via the 8051 microcontrollers.
 
