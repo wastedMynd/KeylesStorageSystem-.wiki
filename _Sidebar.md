@@ -5,8 +5,31 @@
 [Chapter 1](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Chapter-1)
 
 * [Research Aim](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Reseach-Aim)
+* [Objectives & Methodology]()
+* [Importance of the research]()
+* [Delimitations]()
+* [Budget forecast]()
+* [Proposed Timetable]()
+* [Summary]()
+
+[Chapter 2]()
+
+* [Design of Keyless Storage System]()
+* [Introduction]()
+* [Literature Review]()
+* [Simulation Model]()
+* [Comparison and Discussion of Results]()
+* [Project Outcome]()
+* [Recommendation]()
+
+[Bibliography]()
 
 Annexure
 
+* [User Interface]()
 * [Companion Mobile App](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Companion-Mobile-App) 
+* [Database]()
+* [Serial Communication]()
+* [Notes]()
+
  
