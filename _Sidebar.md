@@ -6,7 +6,7 @@
 
 * [Research Aim](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Reseach-Aim)
 * [Objectives & Methodology](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Objectives-&-Methodology)
-* [Importance of the research]()
+* [Importance of the Research](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Importance-of-the-Research)
 * [Delimitations]()
 * [Budget forecast]()
 * [Proposed Timetable]()
