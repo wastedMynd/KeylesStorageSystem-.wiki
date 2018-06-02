@@ -2,7 +2,7 @@
 
 ![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/user%20interface%20for%20storing%20or%20retrieval%20of%20parcels.png)
 
-_The User Interface (UI) used the Android Things/Android Development Platform, please refer to Control Devices under the Raspberry Pi: The User Interface for more information._
+_The User Interface (UI) used the Android Things/Android Development Platform._
 
 The design of the user interface ; used the android things platform, to achieve a user friendly interface. Android things, is a platform that utilizes the Android mobile app (framework), a product that is implemented on the android things design; has many advantage over other devices.
 
