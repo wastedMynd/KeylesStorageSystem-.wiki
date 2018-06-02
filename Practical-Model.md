@@ -7,20 +7,11 @@ The figure above show the practical model for the project design, the control de
 
 The microcontroller circuit on the figure above; shows how it is able to relay the given commands by the Rpi3; this can be seen at the top right corner of this figure. This is achieved using a serial communication between the major devices, their baud rate (the speed of serial communication measured in bits per second (bps)) is much high; at 9600 bps rate and a greater baud rate can be used. As this design is dependent on the serial communication to relay the control behaviour, this hugely benefit the design, due to GPIO pin limitations of the Rpi3, the design implemented the physical security elements on the µC side; the Rpi handles the access control to the security elements.
 
-
---------------------------------------------------------------------------------------------------------------------
-
-![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/practical mode implemented.jpg)
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/practical%20mode%20implemented.jpg)
 
 _The implementation of the Practical model was design on bread boards, so to easily implement the design functionality, the major control devices as seen on the figure above_ 
 
---------------------------------------------------------------------------------------------------------------------
-
-![]()
-_ _
-
-
-![]()
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/simulation_outcome_continued.jpg)
 
 _Both figures show the desired design outcome of the schematic and the user interface that will be used to trigger the control behaviour events_
 
