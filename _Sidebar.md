@@ -8,5 +8,5 @@
 
 Annexure
 
-*[Companion Mobile App](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Companion-Mobile-App) 
+* [Companion Mobile App](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Companion-Mobile-App) 
  
