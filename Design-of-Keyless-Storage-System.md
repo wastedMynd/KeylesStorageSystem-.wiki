@@ -1,5 +1,3 @@
-## Design of Keyless Storage System
-
 # Overview
 
 Importance will be placed on the whole project, which will include the schematic of the project, operating principles, and the programming part that needs to be applied for the operation of the keyless storage system. Chapter 2 presents the literature review section which will have descriptions on existing devices that can be suitable to fulfil the current project, simulation and practical models. The scope of review contains Literature review, the simulation model, practical model, comparison and discussion of results, projects outcome and recommendations.
