@@ -8,7 +8,7 @@ The figure above shows the component diagram of the Keyless Storage System, rasp
 
 ![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/storage%20process.jpg)
 
-_figure above shows steps taken by the shopper at the systems' terminal_
+_figure above shows steps taken by the shopper at the systems' terminal when storing their parcel(s)_
 
 ### Overview of the Store Parcel Activity Diagram: 
 
@@ -50,9 +50,13 @@ Placing a parcel in the storage unit; the weight sensor cannot detect a parcel, 
 •	System will dim that this storage unit is vacant.
 
 
-### Overview of the Retrieve Parcel Activity Diagram: 	
-
+## Retrieving A Parcel Processes
+ 
 ![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/retrieval%20process.png)
+
+_figure above shows steps taken by the shopper at the systems' terminal when retrieving their parcels_
+
+### Overview of the Retrieve Parcel Activity Diagram: 	
 
 1. At the system interface - The shopper must select the parcel retrieval option:
 
@@ -68,7 +72,9 @@ Placing a parcel in the storage unit; the weight sensor cannot detect a parcel, 
 
 1.3.2.1. If the shopper wishes to opt-out, the system will discard the changes done by the shopper, and the process ends.
 
+
 ![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/retrieval%20process_continued.png)
+_figure above shows steps taken by the shopper after locating their selected retrieval unit_
 
 1.4. After the storage door delay has expired, the shopper is required to be at the selected storage unit, to retrieve the parcel.
 
