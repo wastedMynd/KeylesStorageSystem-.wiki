@@ -52,7 +52,7 @@ Placing a parcel in the storage unit; the weight sensor cannot detect a parcel, 
 
 ### Overview of the Retrieve Parcel Activity Diagram: 	
 
-
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/retrieval%20process.png)
 
 1. At the system interface - The shopper must select the parcel retrieval option:
 
@@ -67,6 +67,8 @@ Placing a parcel in the storage unit; the weight sensor cannot detect a parcel, 
 1.3.2. If the password is incorrect the system will let the shopper a chance to retry again.
 
 1.3.2.1. If the shopper wishes to opt-out, the system will discard the changes done by the shopper, and the process ends.
+
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/retrieval%20process_continued.png)
 
 1.4. After the storage door delay has expired, the shopper is required to be at the selected storage unit, to retrieve the parcel.
 
