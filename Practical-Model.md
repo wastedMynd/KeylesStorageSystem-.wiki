@@ -1,7 +1,7 @@
 # Practical Model
 
-![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/practical_model.jpg)
-_ _
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/practical_model.png)
+_figure above shows the practical model_
 
 The figure above show the practical model for the project design, the control devices discussed earlier are soon with arrowheads, the figure is not clear due to image compression, the read is advised to zoom at the figure.
 
