@@ -1,13 +1,14 @@
 # The Load Cell
 
-![]()
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/load_cell.PNG)
 
 _Load Cell ALX-50KG Max Weight 50kg_
 
 The figure above shows the load cell, it is one of the control device(s) that is used for sensing of objects weight.
 
 _Load Cell Specifications_
-![](load_cell_data.png)
+
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/load_cell_data.PNG)
 
 **Applications**
 
