@@ -34,6 +34,8 @@ Annexure
 * [Database](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Database)
 * [Serial Communication](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Serial-Communication)
 * [Electronic Components](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Electronic-Components)
+    * [The Raspberry Pi](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/RaspberryPi)
+    * [The Atmel 8051 Microcontroller](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Microcontroller)
     * [The LCD Display](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/LCD)
     * [The Keypad](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Keypad)
     * [The Load Cell](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/LoadCell)
