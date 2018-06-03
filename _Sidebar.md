@@ -33,3 +33,8 @@ Annexure
 * [Companion Mobile App](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Companion-Mobile-App) 
 * [Database](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Database)
 * [Serial Communication](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Serial-Communication)
+* [Electronic Components](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Electronic-Components)
+    * [The LCD Display](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/LCD)
+    * [The Keypad](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Keypad)
+    * [The Load Cell](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/LCD)
+    * [The ADC Converters](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/ADC)
