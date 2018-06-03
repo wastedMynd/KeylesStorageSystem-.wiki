@@ -1,11 +1,13 @@
-#Raspberry Pi 3 Model B+
+# Raspberry Pi 3 Model B+
 
 
-![]()
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/rpi.jpg)
 
 _The figure above shows Raspberry Pi 3 Model B+_, 
 
 A short comparison to its’ predecessor the Raspberry Pi model B. The table below shows some of the Raspberry Pi 3 model B+ features.
+
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/rpi_data.PNG)
 
 
 **Tasks (done by the Rpi3):**
