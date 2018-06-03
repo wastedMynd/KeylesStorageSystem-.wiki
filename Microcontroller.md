@@ -1,6 +1,6 @@
 # The 8051 Microcontroller (AT89S8253)
 
-![]()
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/microcontroller.png)
 
 _Figure above 8051 Microcontroller - AT89S8253 - DIP 42_
 
