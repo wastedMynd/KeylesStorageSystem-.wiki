@@ -2,17 +2,17 @@
 
 The following comprises of the control devices that the keyless storage system uses,
 
-•	Raspberry Pi 3
+•	<a href="https://github.com/wastedMynd/KeylesStorageSystem-/wiki/RaspberryPi">Raspberry Pi 3</a>
 
-•	8051 Microcontroller (AT89S8253)
+•	<a href="">8051 Microcontroller (AT89S8253)</a>
 
-•	HD44780 4x20 LCD display
+•	<a href="">HD44780 4x20 LCD display</a>
 
-•	Keypad 4x4 Matrix
+•	<a href="">Keypad 4x4 Matrix</a>
 
-•	Load Cell (ALX-50KG)
+•	<a href="">Load Cell (ALX-50KG)</a>
 
-•	ADC Multiplexer
+•	<a href="">ADC Multiplexer</a>
 
 
 Some of the control devices can be referenced on <a href="https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Objectives-&-Methodology">Objectives & Methodology</a>.
