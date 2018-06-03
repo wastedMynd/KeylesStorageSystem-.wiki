@@ -1,5 +1,6 @@
+# The Keypad 
 
-![]()
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/keypad.png)
 
 _Figure above shows the 4x4 Matrix keypad layout,and Pin connections_
 
