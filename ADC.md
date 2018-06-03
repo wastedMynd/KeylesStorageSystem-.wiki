@@ -1,7 +1,7 @@
 # Serial I/O ADC Converters ADC0834-N 8-Bit - 4 Channel Multiplexer
 
 
-![]()
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/adc_data.png)
 
 _Figure above shows the ADC0834-N 4-Channel MUX SOIC/PDIP_
 
