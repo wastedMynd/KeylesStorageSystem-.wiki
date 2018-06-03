@@ -8,7 +8,7 @@ This is an Academic Project; Designed and Developed by Students</font> at the Va
 
 <a href="https://sites.google.com/s/0B5kdqf5nB-cuZ1MtcDdCRk40R0U/p/0B5kdqf5nB-cuZG9PUnhMSHJBRWc/preview?authuser=2">Sizwe I. Mkhonza</a> : **Computer Systems Engineering Undergraduate**
             
-**Contributors**
+**Contributors:**
 
 K. Songa : **Electronic Engineering Undergraduate**
          
