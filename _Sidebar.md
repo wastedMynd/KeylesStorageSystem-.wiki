@@ -28,7 +28,7 @@
 
 Annexure
 
-* [Basic Operation]()
+* [Basic Operation](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Basic-Operation)
 * [User Interface](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/User-Interface)
 * [Companion Mobile App](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Companion-Mobile-App) 
 * [Database](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Database)
