@@ -6,7 +6,7 @@ _Basic connection diagram of the HD44780 4x20 LCD display and Pin connection to 
 
 **Why choose to use 4x20 LCD display, for this project?**
 
-“LCD character displays are a simple and a cost-effective way to display a text. Thanks to the HD44780 controller, the control of the modules has become very simple. However, one must occupy many GPIOs for it. An alternative is the I2C data bus, which means that only two GPIOs are used.” (Control a HD44780 LCD display via I2C with the Raspberry Pi, 2017). Figure 10 show the basic connection diagram of the HD44780 LCD 4x20 display, more information can be obtained for this HD44780LCD4x20 display.
+“LCD character displays are a simple and a cost-effective way to display a text. Thanks to the HD44780 controller, the control of the modules has become very simple. However, one must occupy many GPIOs for it. An alternative is the I2C data bus, which means that only two GPIOs are used.” (Control a HD44780 LCD display via I2C with the Raspberry Pi, 2017). Figure 10 show the basic connection diagram of the <a href="http://www.mantech.co.za/Datasheets/Products/SHD036.pdf">HD44780</a> LCD 4x20 display, more information can be obtained for this HD44780LCD4x20 display.
 
 ![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/lcd_continued.png)
 
