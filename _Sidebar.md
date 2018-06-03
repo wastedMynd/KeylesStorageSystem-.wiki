@@ -33,4 +33,3 @@ Annexure
 * [Companion Mobile App](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Companion-Mobile-App) 
 * [Database](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Database)
 * [Serial Communication](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Serial-Communication)
-* [Notes](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Notes)
