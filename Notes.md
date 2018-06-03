@@ -1,4 +1,8 @@
-![](basic_storage_lock_behaviour.gif) 
+# Notes
+
+## Locking
+
+![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/basic_storage_lock_behaviour.gif) 
 
 _This figure shows the basic storage unit locking and unlocking behaviour._
 
