@@ -36,5 +36,5 @@ Annexure
 * [Electronic Components](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Electronic-Components)
     * [The LCD Display](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/LCD)
     * [The Keypad](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Keypad)
-    * [The Load Cell](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/LCD)
+    * [The Load Cell](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/LoadCell)
     * [The ADC Converters](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/ADC)
