@@ -4,13 +4,13 @@
 
 _This figure shows the basic storage unit locking and unlocking behaviour._
 
-This SW1 can be replaced by a microcontroller IO pin, as it's the one that controls the state a of the lock (represented by the Lamp L1).
+This SW1 is a switch ,and can be replaced by a microcontroller IO pin, as it's the one that controls the state a of the lock (represented by the Lamp L1).
 
-The button represents the door condition, and is a sensor for the storage unit door.
+The button represents the door's condition, and is a sensor for the storage unit door.
 
 The OJ-SH-105HM is a 5VDC coil relay able to switch voltages ranging from 277VAC, 30VDC - Max.
 
-The ULN2002A is a Darlington pair buffer for relay to pass the 12Volts DC to the Lock, it invert the voltage passed by the switch/IO pin, to cause the relay coil to collapse the magnetic field when switch is in a low state, causing the coil to switch off the relays' miniature.
+The ULN2002A is a Darlington pair buffer is a driver interface for the relay, it invert the voltage passed by the switch/IO pin, that causes the relay coil to either energize or collapse the  relays' coil when switch is in a high to, low state; causing the relay to switch on or off the relays.
 
 **Note**
 
