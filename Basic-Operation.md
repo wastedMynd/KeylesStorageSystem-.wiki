@@ -10,7 +10,8 @@ The button represents the door's condition, and is a sensor for the storage unit
 
 The OJ-SH-105HM is a 5VDC coil relay able to switch voltages ranging from 277VAC, 30VDC - Max.
 
-The ULN2002A is a Darlington pair (load buffer or driver interface) for the relay, it inverts the voltage passed by the switch/IO pin, that causes the relay coil to either energize or collapse the magnetic field of the relays' coil when switch is in a high to, low state; causing the relay; to switch on or off.
+The ULN2002A is a Darlington pair (load buffer or driver interface) for the relay; is a basic pair of transistors where the second transistor amplifiers the output current of the first transistor. This gives you a high current gain than a single transistor and allows the low voltage, low current output of a microcontroller to drive the high current relay;
+by either energize or collapse the magnetic field of the relays' coil when switch is in a high to, low state; causing the relay; to switch on or off.
 
 **Note**
 
