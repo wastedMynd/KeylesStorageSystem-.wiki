@@ -30,7 +30,7 @@ Annexure
 
 * [Basic Operation](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Basic-Operation)
 * [UML Analysis](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/UML-Analysis)
-* [User Interface](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/User-Interface)
+* [Terminal User Interface](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/User-Interface)
 * [Companion Mobile App](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Companion-Mobile-App) 
 * [Database](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Database)
 * [Serial Communication](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Serial-Communication)
