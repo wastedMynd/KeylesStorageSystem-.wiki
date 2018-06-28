@@ -40,5 +40,6 @@ Annexure
     * [The Keypad](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Keypad)
     * [The Load Cell](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/LoadCell)
     * [The ADC Converters](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/ADC)
-*[Design Process]
+
+Design Process
     *[UML Analysis](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/UML-Analysis)
