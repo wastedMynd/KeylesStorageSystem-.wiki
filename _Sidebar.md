@@ -29,6 +29,7 @@
 Annexure
 
 * [Basic Operation](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Basic-Operation)
+* [UML Analysis](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/UML-Analysis)
 * [User Interface](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/User-Interface)
 * [Companion Mobile App](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Companion-Mobile-App) 
 * [Database](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Database)
@@ -40,7 +41,3 @@ Annexure
     * [The Keypad](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Keypad)
     * [The Load Cell](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/LoadCell)
     * [The ADC Converters](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/ADC)
-
-Design Process
-
-    *[UML Analysis](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/UML-Analysis)
