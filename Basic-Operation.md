@@ -1,4 +1,3 @@
-## Basic Operation
 
 ![](https://github.com/wastedMynd/KeylesStorageSystem-/blob/master/basic_storage_lock_behaviour.gif) 
 
